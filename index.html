@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星云流体 (Nebula Flow)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <canvas id="canvas"></canvas>
+    <div class="info">星云流体 (Nebula Flow) | 移动鼠标体验交互 — 单击释放反重力冲击波</div>
+    
+    <div class="controls">
+        <div style="margin-bottom: 10px; font-weight: bold;">🎵 音频可视化控制</div>
+        <button id="startMic">🎤 启用麦克风输入</button>
+        <button id="startSystemAudio" style="display: none;">🔊 启用系统音频</button>
+        <button id="useClickMode">🖱️ 切换到点击频率模式</button>
+        <div class="status">
+            <div>模式: <span id="modeStatus">待选择</span></div>
+            <div style="margin-top: 5px;">震动强度: <span id="intensityStatus">0%</span></div>
+            <div class="meter">
+                <div class="meter-bar" id="intensityMeter" style="width: 0%"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

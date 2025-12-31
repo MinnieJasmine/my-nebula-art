@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow: hidden;
+    background: #000;
+    font-family: 'Arial', sans-serif;
+}
+
+#canvas {
+    display: block;
+    cursor: none;
+}
+
+.info {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    color: rgba(0, 255, 255, 0.6);
+    font-size: 14px;
+    z-index: 100;
+    pointer-events: none;
+    text-shadow: 0 0 10px rgba(0, 255, 255, 0.8);
+}
+
+.controls {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 100;
+    background: rgba(0, 0, 0, 0.7);
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid rgba(0, 255, 255, 0.3);
+    color: rgba(0, 255, 255, 0.9);
+    font-size: 12px;
+    min-width: 200px;
+}
+
+.controls button {
+    background: rgba(0, 255, 255, 0.2);
+    border: 1px solid rgba(0, 255, 255, 0.5);
+    color: rgba(0, 255, 255, 0.9);
+    padding: 8px 15px;
+    margin: 5px 0;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+    transition: all 0.3s;
+}
+
+.controls button:hover {
+    background: rgba(0, 255, 255, 0.4);
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.5);
+}
+
+.controls button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.controls .status {
+    margin-top: 10px;
+    padding-top: 10px;
+    border-top: 1px solid rgba(0, 255, 255, 0.2);
+    font-size: 11px;
+}
+
+.controls .meter {
+    width: 100%;
+    height: 4px;
+    background: rgba(0, 255, 255, 0.1);
+    border-radius: 2px;
+    margin-top: 5px;
+    overflow: hidden;
+}
+
+.controls .meter-bar {
+    height: 100%;
+    background: linear-gradient(90deg, 
+        rgba(0, 255, 255, 0.8), 
+        rgba(138, 43, 226, 0.8));
+    transition: width 0.1s;
+    box-shadow: 0 0 10px rgba(0, 255, 255, 0.6);
+}
+
